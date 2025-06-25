@@ -23,7 +23,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 - [GNU Stow](https://austink.dev/articles/make-managing-dotfiles-a-breeze-with-stow) - Symlink your files so that you can track changes with git. [This repo](https://github.com/austin-karren/dotfiles) uses GNU Stow to symlink to the home directory of my macOS user.
 - [TablePlus](https://tableplus.com/) - Great if you need to run a PostgreSQL, Mysql, or other relational DB locally without docker (macOS only)
 
-## macOS specific tools
+## Mac specific tools
 - [Raycast](https://www.raycast.com/) - Replaces spotlight and great for extensions and shortcuts. For my Raycast setup and preferences click here
 - [Mac Mouse Fix](https://macmousefix.com/en/) - Paid but affordable. Fixes problems with macOS not supporting 3rd party mice. Adds all OS features to your mouse and lets you separate normal scrolling and natural scrolling behaviors for mouses and track pads (IDK why macOS doesn't have an option for this by default but it's dumb)
 - [AltTab](https://alt-tab-macos.netlify.app/) - Window management for alt-tab on macOS
