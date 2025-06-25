@@ -37,7 +37,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 - Node.js - Managed through Volta (don't mix with a homebrew install, NVM, or a manual download, it might confuse your system on which nodejs and npm version to use)
 - NPM - Can be managed through NVM, pnpm, or Volta but don't mix them. Just pick one solution to manage your npm version
 - Pnpm - Stands for Performant NPM. Great for nodejs applications and I prefer to use this over NPM if I can. Can be managed through homebrew or Volta but don't mix them. I prefer to keep everything in Volta
-- Bun - A runtime and package manager but distinctly separate from nodejs. Compatible with most nodejs applications such as next.js
+- [Bun](https://bun.sh/) - A runtime and package manager but distinctly separate from nodejs. Compatible with most nodejs applications such as next.js
 - Deno - A runtime and package manager but distinctly separate from nodejs. Compatible with most nodejs applications such as next.js. Different than Bun but another great option
 
 ![CleanShot 2025-06-25 at 10 43 31@2x](https://github.com/user-attachments/assets/4efe5b1a-e43f-44e7-84d2-2aded00c5250)
