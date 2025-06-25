@@ -4,7 +4,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 ## Applications and productivity tools
 
 ### Everyday tools
-- [Notion Calendar] (https://www.notion.com/product/calendar) - Syncs with my Google Calendar and it can run in the background to make sure I don’t miss any events
+- [Notion Calendar](https://www.notion.com/product/calendar) - Syncs with my Google Calendar and it can run in the background to make sure I don’t miss any events
 - Affinity Photo 2 - Photoshop replacement, only needs a one time purchase
 - Figma - For designs
 - Steam - For games
