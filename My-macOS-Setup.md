@@ -33,7 +33,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 - CleanShot X - Paid but affordable. Not a necessary app but really great for taking clean screenshots or recording video as gif's. I use it every day
 
 ### JS Stuff
-- Volta - My default version manager for all things nodejs, npm and pnpm related
+- [Volta](https://volta.sh/) - My default version manager for all things nodejs, npm and pnpm related
 - Node.js - Managed through Volta (don't mix with a homebrew install, NVM, or a manual download, it might confuse your system on which nodejs and npm version to use)
 - NPM - Can be managed through NVM, pnpm, or Volta but don't mix them. Just pick one solution to manage your npm version
 - Pnpm - Stands for Performant NPM. Great for nodejs applications and I prefer to use this over NPM if I can. Can be managed through homebrew or Volta but don't mix them. I prefer to keep everything in Volta
