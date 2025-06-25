@@ -1,4 +1,4 @@
-# My macOS Setup
+# Introduction
 A guide on what app's I use in case I ever need to set my Mac up from scratch again. My recommendations for Windows or Linux is very similar except for Windows swap out the macOS dev environment recommendations for WSL and swap the app Raycast for Microsoft PowerToys (for now until Raycast comes out with a windows app)
 
 ## Everyday tools
