@@ -34,4 +34,4 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 JavaScript runtimes and dependencies can be crazy to manage. See how I keep everything organized and what I use [here](https://github.com/austin-karren/dotfiles/wiki/JavaScript-Development-Environment).
 
 ## Fonts
-I use a couple of different fonts for my developer setup. See which fonts I add to my fontbook [here](https://github.com/austin-karren/dotfiles/wiki/Fonts)
+I use a couple of different fonts for my setup. See which fonts I add to my fontbook [here](https://github.com/austin-karren/dotfiles/wiki/Fonts)
