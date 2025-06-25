@@ -5,14 +5,14 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 
 ### Everyday tools
 - [Notion Calendar](https://www.notion.com/product/calendar) - Syncs with my Google Calendar and it can run in the background to make sure I don’t miss any events
-- Affinity Photo 2 - Photoshop replacement, only needs a one time purchase
+- [Affinity Photo](https://affinity.serif.com/en-us/photo/?srsltid=AfmBOopnuJmOQ8u5XrTiyG-cOFwibjI7i1kl5EbBLZR_3DcB4OXt3ERi) - Photoshop replacement, only needs a one time purchase
 - Figma - For designs
 - Steam - For games
 - Moonlight - For streaming my desktop pc to my Mac
 - Proton - For password manager, also includes browser extensions
 - Google Chrome - No explanation needed
 - Google Messages - Web shortcut for messages on my Android phone
-- Modrinth - Best Minecraft launcher for macOS or linux (I use it on Windows too)
+- [Modrinth](https://modrinth.com/app) - Best Minecraft launcher for macOS or linux (I use it on Windows too)
 - Discord - For chats and games
 - Signal - For private chats
 
