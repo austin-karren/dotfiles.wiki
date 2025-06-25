@@ -17,7 +17,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 ## Developer tools
 - [Ghostty](https://ghostty.org/) - My preferred terminal emulator for platform-native Ui and GPU acceleration. See my config file [here](https://github.com/austin-karren/dotfiles/wiki/Ghostty-Settings)
 - [Homebrew](https://brew.sh/) - Can be managed through the homebrew raycast extension
-- [Zed](https://zed.dev/) - My preferred editor. Built in Rust so it's super fast. Managing extensions as isn't needed with this editor compared to Vscode. See my Zed settings [here](https://github.com/austin-karren/dotfiles/wiki/Zed-Settings)
+- [Zed](https://zed.dev/) - My preferred editor. Built in Rust so it's super fast. Managing extensions isn't needed with this editor as much compared to Vscode. See my Zed settings [here](https://github.com/austin-karren/dotfiles/wiki/Zed-Settings)
 - [Expo Orbit](https://docs.expo.dev/build/orbit/) - One-click build, launcher, and simulator management application for Expo React Native. Follow the docs for installation. Requires Android studio or Xcode as dependencies to emulate Android or iOS applications.
 - [Open Code AI](https://opencode.ai/) - CLI application for agentic code editing with a really clean UI and easy to understand (I prefer to use this over Cursor and other Vscode clones, also try Gemini CLI and Claude Code)
 - [GNU Stow](https://austink.dev/articles/make-managing-dotfiles-a-breeze-with-stow) - Symlink your files so that you can track changes with git. [This repo](https://github.com/austin-karren/dotfiles) uses GNU Stow to symlink to the home directory of my macOS user.
