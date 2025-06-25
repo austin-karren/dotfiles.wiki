@@ -31,7 +31,7 @@ A guide on what app's I use in case I ever need to set a Mac up from scratch aga
 - [AltTab](https://alt-tab-macos.netlify.app/) - Window management for alt-tab on macOS
 - Screen Studio - Paid but great for recording product demo's. I don't recommend unless you really need this because it is pricy
 - [Cleanshot X](https://cleanshot.com/) - Paid but affordable. Not a necessary app but really great for taking clean screenshots or recording video as gif's. I use it every day
-- Window Management - I used to use [Rectangle](https://rectangleapp.com/) for window management but now I just use the built in macOS window management. Be sure to just [turn off the gaps](https://appleinsider.com/inside/macos-sequoia/tips/how-to-turn-off-the-gaps-in-macos-sequoias-window-tiling) if you don't like them.
+- Window Management - I used to use [Rectangle](https://rectangleapp.com/) for window management and it's still great but now I just use the built in macOS window management. Be sure to just [turn off the gaps](https://appleinsider.com/inside/macos-sequoia/tips/how-to-turn-off-the-gaps-in-macos-sequoias-window-tiling) if you don't like them. Raycast also has window management but I haven't tried it because most of the good features are in the paid tier.
 
 ## JS Stuff
 JavaScript runtimes and dependencies can be crazy to manage. See how I keep everything organized and what I use [here](https://github.com/austin-karren/dotfiles/wiki/JavaScript-Development-Environment).
