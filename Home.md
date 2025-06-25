@@ -9,3 +9,6 @@ Wiki links for additional setup guides and things I can't symlink easily:
 - [JavaScript Development Environment](https://github.com/austin-karren/dotfiles/wiki/JavaScript-Development-Environment)
 - [Zed Settings](https://github.com/austin-karren/dotfiles/wiki/Zed-Settings)
 - [Fonts](https://github.com/austin-karren/dotfiles/wiki/Fonts)
+
+Deprecated links:
+- [Vscode Settings](https://github.com/austin-karren/dotfiles/wiki/Vscode-settings)
