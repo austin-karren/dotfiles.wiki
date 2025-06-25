@@ -24,7 +24,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 - [TablePlus](https://tableplus.com/) - Great if you need to run a PostgreSQL, Mysql, or other relational DB locally without docker (macOS only)
 
 ## Mac specific tools
-- [Raycast](https://www.raycast.com/) - Replaces spotlight and great for extensions and shortcuts. For my Raycast setup and preferences click here
+- [Raycast](https://www.raycast.com/) - Replaces spotlight and great for extensions and shortcuts. For my Raycast setup and preferences click [here](https://github.com/austin-karren/dotfiles/wiki/Raycast)
 - [Mac Mouse Fix](https://macmousefix.com/en/) - Paid but affordable. Fixes problems with macOS not supporting 3rd party mice. Adds all OS features to your mouse and lets you separate normal scrolling and natural scrolling behaviors for mouses and track pads (IDK why macOS doesn't have an option for this by default but it's dumb)
 - [AltTab](https://alt-tab-macos.netlify.app/) - Window management for alt-tab on macOS
 - Screen Studio - Paid but great for recording product demo's. I don't recommend unless you really need this because it is pricy
