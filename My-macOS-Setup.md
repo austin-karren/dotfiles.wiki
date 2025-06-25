@@ -1,5 +1,5 @@
 # My macOS Setup
-A guide on what app's I use in case I ever need to set my Mac up from scratch again. My recommendations for windows are very similar except use WSL and windows power-toys to replace Raycast for now until Raycast comes on on Windows.
+A guide on what app's I use in case I ever need to set my Mac up from scratch again. My recommendations for windows is very similar except swap out macOS dev environment for WSL and swap Raycast for windows power-toys (for now unit Raycast comes out with a windows app)
 
 ## Everyday tools
 - [Notion Calendar](https://www.notion.com/product/calendar) - Syncs with my Google Calendar and it can run in the background to make sure I don’t miss any events
