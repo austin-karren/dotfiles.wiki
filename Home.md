@@ -1,3 +1,5 @@
+This Repo is keep track of my setup for macOS but for Windows and Linux see the introduction section of [My macOS Setup](https://github.com/austin-karren/dotfiles/wiki/My-macOS-Setup#introduction).
+
 [README](https://github.com/austin-karren/dotfiles)
 
 Wiki links for additional references and things I can't symlink easily:
