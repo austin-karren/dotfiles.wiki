@@ -15,7 +15,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 - Signal - For private chats
 
 ## Developer tools
-- [Ghostty](https://ghostty.org/) - My preferred terminal emulator for platform-native Ui and GPU acceleration. See my config file here
+- [Ghostty](https://ghostty.org/) - My preferred terminal emulator for platform-native Ui and GPU acceleration. See my config file [here](https://github.com/austin-karren/dotfiles/wiki/Ghostty-Settings)
 - [Homebrew](https://brew.sh/) - Can be managed through the homebrew raycast extension
 - [Zed](https://zed.dev/) - My preferred editor. Built in Rust so it's super fast. Managing extensions as isn't needed with this editor compared to Vscode. See my Zed settings [here](https://github.com/austin-karren/dotfiles/wiki/Zed-Settings)
 - [Expo Orbit](https://docs.expo.dev/build/orbit/) - One-click build, launcher, and simulator management application for Expo React Native. Follow the docs for installation. Requires Android studio or Xcode as dependencies to emulate Android or iOS applications.
