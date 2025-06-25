@@ -2,7 +2,7 @@ This Repo is keep track of my setup for macOS but for Windows and Linux see the 
 
 For info on how to symlink see the [README](https://github.com/austin-karren/dotfiles).
 
-Wiki links for additional references and things I can't symlink easily:
+Wiki links for additional setup guides and things I can't symlink easily:
 - [My macOS Setup](https://github.com/austin-karren/dotfiles/wiki/My-macOS-Setup)
 - [Ghostty Settings](https://github.com/austin-karren/dotfiles/wiki/Ghostty-Settings)
 - [Raycast](https://github.com/austin-karren/dotfiles/wiki/Raycast)
