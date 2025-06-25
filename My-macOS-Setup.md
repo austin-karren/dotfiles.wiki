@@ -22,7 +22,7 @@ A guide on what app's I use in case I ever need to set my Mac up from scratch ag
 - [Open Code AI](https://opencode.ai/) - CLI application for agentic code editing with a really clean UI and easy to understand (I prefer to use this over Cursor and other Vscode clones, also try Gemini CLI and Claude Code)
 - [GNU Stow](https://austink.dev/articles/make-managing-dotfiles-a-breeze-with-stow) - Symlink your files so that you can track changes with git. [This repo](https://github.com/austin-karren/dotfiles) uses GNU Stow to symlink to the home directory of my macOS user.
 - [Git Config](https://github.com/austin-karren/dotfiles/blob/main/.gitconfig) - Shown in this repo.
-- [ZSH Config](https://github.com/austin-karren/dotfiles/blob/main/.zshrc) - My default zsh config for my Mac. Includes ascii art and hints on startup. The startup hint assumes that you are using my Ghostty config. Also shown in this repo.
+- [ZSH Config](https://github.com/austin-karren/dotfiles/blob/main/.zshrc) - My default zsh config for my Mac. Includes ascii art and hints on startup. One of the startup hints assumes that you are using my Ghostty with my config. Also shown in this repo.
 - [TablePlus](https://tableplus.com/) - Great if you need to run a PostgreSQL, Mysql, or other relational DB locally without docker (macOS only)
 
 ## Mac specific tools
