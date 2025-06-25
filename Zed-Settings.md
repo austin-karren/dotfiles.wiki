@@ -1,4 +1,4 @@
-```json
+```jsonc
 {
   "lsp": {
     "tailwindcss-language-server": {
