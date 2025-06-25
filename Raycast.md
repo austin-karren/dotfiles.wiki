@@ -18,8 +18,7 @@
 - GitHub
 
 ## Shortcuts (Hotkey)
-For opening an app or performing an action with a keyboard shortcut (no need to launch Raycast as long as it is open in the background)
-My hyper key is caps lock
+For opening an app or performing an action with a keyboard shortcut (no need to launch Raycast as long as it is open in the background). My hyper key is bound to my caps lock key through raycast advanced settings.
 - Discord - `hyper D`
 - Finder - `hyper F`
 - Ghostty - `hyper G`
