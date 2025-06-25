@@ -17,7 +17,8 @@
 - Slack
 - GitHub
 
-## Shortcuts (Hotkey) - For opening an app or performing an action with a keyboard shortcut (no need to launch Raycast as long as it is open in the background)
+## Shortcuts (Hotkey)
+For opening an app or performing an action with a keyboard shortcut (no need to launch Raycast as long as it is open in the background)
 My hyper key is caps lock
 - Discord - `hyper D`
 - Finder - `hyper F`
